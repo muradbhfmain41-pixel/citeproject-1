@@ -1,4 +1,4 @@
-# Git Practical 3
+# Version B
 
 A greeting program for practicing Git.
 
